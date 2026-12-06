@@ -1,0 +1,23 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "作业一：主从 Agent + 重写",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\plan_execute_replan.py",
+      "python": "E:\\uv\\projects\\.venv\\Scripts\\python.exe",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "作业二：SQL 查询工具",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}\\sql_agent.py",
+      "python": "E:\\uv\\projects\\.venv\\Scripts\\python.exe",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
